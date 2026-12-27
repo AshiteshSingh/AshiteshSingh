@@ -39,7 +39,9 @@ I am **18 years old** — an **ML Research Fellow at AnthologyResearch (Polymath
 Combining **Machine Learning and Quantum Computing (QML)** to engineer high-performance distributed simulators and optimize QML trainability.
 
 🏆 **Open Source Contributor to [TensorFlow](https://github.com/tensorflow/tensorflow/pulls) (18+ PRs) & [OpenXLA](https://github.com/openxla/xla/pulls) (1 PR)**  
-Authored and merged **19 contributions** spanning distributed training (`tf.distribute.AutoStrategy`), core variable slice assignment, quantization layers (`QuantizedDense`), `float64` autodiff numerical stability (`tanh` and `softmax` VJPs, `logdet`), C++ CPU/MKL kernels (`Digamma`, segment reductions), XLA HLO compiler lowering, and Python runtime safety.
+Authored and merged **19 contributions** spanning distributed training ([`tf.distribute.experimental.auto_strategy`](https://github.com/tensorflow/tensorflow/pull/129224)), core variable slice assignment, quantization layers (`QuantizedDense`), `float64` autodiff numerical stability (`tanh` and `softmax` VJPs, `logdet`), C++ CPU/MKL kernels (`Digamma`, segment reductions), XLA HLO compiler lowering, and Python runtime safety.
+
+- ✨ **Highlight — [`tf.distribute.experimental.auto_strategy` (TensorFlow PR #129224)](https://github.com/tensorflow/tensorflow/pull/129224):** Merged a new factory API that automatically detects available hardware and environment config to select the optimal distribution strategy — no more manual probing or boilerplate conditionals. Routes multi-worker `TF_CONFIG` setups to `CollectiveAllReduceStrategy` (excluding parameter-server clusters), Cloud TPU VMs/nodes to `TPUStrategy` without prematurely locking the eager context, multi-GPU hosts to `MirroredStrategy`, and safely falls back to `OneDeviceStrategy` with diagnostic warnings.
 
 🏫 **Education**  
 Grade 12 at **Little Flower School**, managing tech alongside academics.
