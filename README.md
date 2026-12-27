@@ -24,7 +24,7 @@
 
 ## 👋 About Me
 
-My name is **Ashitesh Singh**. I am an **ML Research Fellow at AnthologyResearch (Polymath AI Labs)** and an **Independent Security Researcher**, combining Machine Learning, Quantum Computing, and vulnerability research.
+I am **18 years old** — an **ML Research Fellow at AnthologyResearch (Polymath AI Labs)** and an **Independent Security Researcher**, combining Machine Learning, Quantum Computing, and vulnerability research.
 
 🧑‍🔬 **Role**  
 **Quantum Computing & Security Researcher**
