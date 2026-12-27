@@ -1,11 +1,11 @@
 <h1 align="center">Hi, I'm Ashitesh Singh 👋</h1>
 
 <p align="center">
-  <b>Quantum Computing · Machine Learning · Cybersecurity</b>
+  <b>Quantum Computing · Machine Learning · Security Research</b>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F75C7E&center=true&vCenter=true&width=650&lines=Quantum+Computing+Researcher;QML+Engineer;GPU+%2F+TPU+Simulator+Architect;x86_64+Assembly+%26+Reverse+Engineering" alt="Research and engineering interests" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F75C7E&center=true&vCenter=true&width=650&lines=ML+Research+Fellow+%40+AnthologyResearch;Independent+Security+Researcher;Quantum+Computing+Researcher;x86_64+Assembly+%26+Reverse+Engineering" alt="Research and engineering interests" />
 </p>
 
 <p align="center">
@@ -24,11 +24,16 @@
 
 ## 👋 About Me
 
+My name is **Ashitesh Singh**. I am an **ML Research Fellow at AnthologyResearch (Polymath AI Labs)** and an **Independent Security Researcher**, combining Machine Learning, Quantum Computing, and vulnerability research.
+
 🧑‍🔬 **Role**  
-**Quantum Computing Researcher**
+**Quantum Computing & Security Researcher**
 
 🤖 **Right now**  
-**ML Engineer & Research Fellow at AnthologyResearch (Polymath AI Labs)**
+**ML Research Fellow at AnthologyResearch (Polymath AI Labs)** · Currently learning **Quantum Cryptography**
+
+🛡️ **Security Research**  
+**Independent Security Researcher** — responsibly disclosed many vulnerabilities and acknowledged by **CERT-In**.
 
 🎓 **Research Focus**  
 Combining **Machine Learning and Quantum Computing (QML)** to engineer high-performance distributed simulators and optimize QML trainability.
